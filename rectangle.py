@@ -1,11 +1,14 @@
+from validation import check_lengths
+
+
 def area(a, b):
-    '''Accepts the rectangle of a rectangle and returns its area'''
+    '''Return the area of a rectangle with sides a and b.'''
+    check_lengths(a, b)
+    return a * b
 
-    return a * b 
 
-
-def perimeter(a, b): 
-    '''Accepts the rectangle of a rectangle and returns its perimeter'''
-
+def perimeter(a, b):
+    '''Return the perimeter of a rectangle with sides a and b.'''
+    check_lengths(a, b)
     return (2 * a) + (2 * b)
 
